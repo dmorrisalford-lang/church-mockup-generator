@@ -1,0 +1,67 @@
+Church Website Mockup Batch - Generated
+==================================================
+
+Atlanta First United Methodist Church
+  Style: Contemporary
+  File: atlanta-first-united-methodist-church-contemporary.html
+
+Peachtree Road UMC
+  Style: Contemporary
+  File: peachtree-road-umc-contemporary.html
+
+Northside Drive Baptist UMC
+  Style: Modern
+  File: northside-drive-baptist-umc-modern.html
+
+Sandy Springs UMC
+  Style: Modern
+  File: sandy-springs-umc-modern.html
+
+Dunwoody United Methodist Church
+  Style: Modern
+  File: dunwoody-united-methodist-church-modern.html
+
+East Cobb UMC
+  Style: Modern
+  File: east-cobb-umc-modern.html
+
+Mt. Bethel UMC
+  Style: Modern
+  File: mt.-bethel-umc-modern.html
+
+Johnson Ferry UMC
+  Style: Modern
+  File: johnson-ferry-umc-modern.html
+
+Decatur First UMC
+  Style: Traditional
+  File: decatur-first-umc-traditional.html
+
+St. Mark UMC Atlanta
+  Style: Traditional
+  File: st.-mark-umc-atlanta-traditional.html
+
+Grace United Methodist Church
+  Style: Traditional
+  File: grace-united-methodist-church-traditional.html
+
+Central UMC
+  Style: Traditional
+  File: central-umc-traditional.html
+
+River of Life UMC
+  Style: Contemporary
+  File: river-of-life-umc-contemporary.html
+
+New Hope UMC
+  Style: Modern
+  File: new-hope-umc-modern.html
+
+Faith Community UMC
+  Style: Modern
+  File: faith-community-umc-modern.html
+
+Cornerstone UMC
+  Style: Contemporary
+  File: cornerstone-umc-contemporary.html
+
